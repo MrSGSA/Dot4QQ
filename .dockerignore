@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!requirements.txt
+!integration/
+!integration/production/
+!integration/production/app/
+!integration/production/app/*.py
+!dot4qq_core/
+!dot4qq_core/*.py
+!dot4qq_connect/
+!dot4qq_connect/*.py

@@ -1,0 +1,21 @@
+services:
+  mcp:
+    build: .
+    env_file:
+      - "${DOT4QQ_ENV_FILE:?Generate parameters with scripts/init_config.py}"
+    environment:
+      DB_PATH: /data/state.sqlite3
+    ports:
+      - "127.0.0.1:${DOT4QQ_PORT:-8765}:8000"
+    volumes:
+      - dot4qq-data:/data
+    networks:
+      - bridge
+    restart: unless-stopped
+
+volumes:
+  dot4qq-data:
+
+networks:
+  bridge:
+    name: "${DOT4QQ_NETWORK:-dot4qq}"

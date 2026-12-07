@@ -1,0 +1,5 @@
+name: dot4qq_qq_gateway
+display_name: Dot4QQ QQ Bridge
+version: v0.4.2
+author: Dot4QQ
+desc: Connect a verified private chat through a compatible OneBot gateway.

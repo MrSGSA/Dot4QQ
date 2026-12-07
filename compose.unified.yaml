@@ -1,0 +1,16 @@
+services:
+  mcp:
+    command: ["python", "-m", "app.unified"]
+    environment:
+      DOT4QQ_UNIFIED_CONFIG: /run/dot4qq/unified.private.json
+    volumes:
+      - "${DOT4QQ_STATE_DIR:?Set the private configuration directory}:/run/dot4qq:ro"
+    ports:
+      - "127.0.0.1:${DOT4QQ_WEIXIN_PORT:-8766}:8001"
+      - "127.0.0.1:${DOT4QQ_FAMILY_PORT:-8767}:8002"
+    networks:
+      bridge:
+        aliases:
+          - weixin-mcp
+          - weixin-family-parent-a
+          - weixin-family-parent-b

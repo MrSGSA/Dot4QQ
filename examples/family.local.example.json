@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "DOT4QQ_WEIXIN_ENABLED": "0",
+    "DOT4QQ_WEIXIN_ONLY": "1",
+    "DOT4QQ_WEIXIN_ROLE": "family",
+    "DOT4QQ_WEIXIN_MEDIA_ENABLED": "0",
+    "DOT4QQ_WEIXIN_DOCUMENTS_ENABLED": "0",
+    "DOT4QQ_WEIXIN_DEVICES_ENABLED": "0",
+    "DOT4QQ_BRIDGE_ENABLED": "0"
+  },
+  "scopes": ["weixin:read", "weixin:reply"],
+  "media_example": {
+    "scopes": ["weixin:media.read", "weixin:media.reply"],
+    "receive": ["image", "voice"],
+    "send": ["image"]
+  },
+  "profiles": {
+    "parent-a": {
+      "origin": "https://parent-a.example.test",
+      "binding": {
+        "adapter_id": "ruby-weixin-family-parent-a",
+        "account_id": "fixture-bot-a",
+        "user_id": "fixture-sender-a",
+        "session_id": "fixture-sender-a",
+        "generation": "000000000000000000000000000000a1",
+        "expires_at": null,
+        "principal": "oauth:weixin-family:000000000000000000000000000000a1"
+      }
+    },
+    "parent-b": {
+      "origin": "https://parent-b.example.test",
+      "binding": {
+        "adapter_id": "ruby-weixin-family-parent-b",
+        "account_id": "fixture-bot-b",
+        "user_id": "fixture-sender-b",
+        "session_id": "fixture-sender-b",
+        "generation": "000000000000000000000000000000b2",
+        "expires_at": null,
+        "principal": "oauth:weixin-family:000000000000000000000000000000b2"
+      }
+    }
+  }
+}

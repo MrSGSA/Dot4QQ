@@ -1,0 +1,7 @@
+name: dot4qq_weixin_gateway
+display_name: Dot4QQ 官方微信入口
+desc: 将已绑定的微信私聊与授权附件交给原 Ruby，并把回复发回原会话。
+version: v0.4.3
+author: Dot4QQ
+support_platforms:
+  - weixin_oc
